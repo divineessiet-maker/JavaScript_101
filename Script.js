@@ -1,0 +1,489 @@
+// let creates a variable whose value can be changed (reassigned later)
+// let firstName ="Tinubu";
+// let lastName ="Ahmed";
+// console.log(firstName);
+
+// const creates variable whose value is 'constant' and cannot be re-assigned 
+// const school ='Gomycode'
+// console.log(school)
+// // ***
+
+// let score =10;
+// score=20;
+// console.log(score)
+// score=30;
+// console.log(score)
+
+
+// // ! CONST 
+// const pi = 3.14;
+// console.log(pi);
+
+
+// ** initilization
+// let can be declared without an initial value it defaults to undefined.
+// Must be initilized with a value immediately when declared.
+
+// let playName;
+// playName = 'marioo ';
+
+// playerName =' ayo';
+// console.log(playerName);
+
+// const maxLives;
+
+
+// ! One of the Misconceptions of const is that developers thinks it makes a value immutable whereas what it dose is that, it only prevents re-assignment of the variable identifier.
+
+// const user ={name: 'Imaann'};
+
+
+// user.name = 'pawaa';
+// console.log(user);
+
+// in javascript , u can't really build logic until u understand the difference btw a simple number , a piece of text, and a list of items.
+
+// ** primitive data Types : these are the basic building block, u need to know how they behave because they are "immutabile" (cannot be changed directly,only replaced).
+/*(
+*strings:Text data
+*strings:integers and decimals
+*strings:True or false
+*undefined vs Null
+
+*/
+ 
+// ***strings
+// in programming a string is just a fancy word for test, It is a sequence of characters (letters, numbers, symbols) strung together.
+// ? How to create a string.
+// There are three ways to define a string to javascript
+// ? single & double Quotes (the basics) these works almost exactly the same,You judt need to add the starting and ending quote.
+
+
+// const firstName = 'ibraheem'; // single quotes ( Common Preferences)
+// const lastName = "omikunle"; // Double quotes 
+
+// ? backlists(The superpower ) introduced in modern javascript (ES6), backtick(') are special they allow you to do two powerful things .
+/*
+- multi-line strings: u can press enter without breaking the code.
+-String interpolation: u can inject variables directly into the text using $().
+*/
+
+// const name = " Princess";
+// const age = 25;
+
+// // // old way (messy) 
+// // // Concatenation
+// const oldGreetings = "hello, my name is" + name + "and I am " + age  + ".";
+// console.log(oldGreetings);
+
+// // // the mordern way(clean)
+// // const newGreeting = 'Hello, my name is ${name} and I am ${age}.'
+// // console.log(newGreeting);
+
+
+
+
+
+// // let text ='hello';
+// // // console.log(text[0,1]);
+// // text[0] = 'J'// invalid
+// // text = 'jello';
+// // console.log(text);
+
+
+
+
+
+
+
+
+// // friday 23rd
+// // ** Getting info from strings 
+// // Even though strings are just text ,javascript treats them like of character.
+// // Lemgth Find out how main charaters are in the string ( inclined space).
+
+// const password ='12345';
+// console.log(password.length);
+// // accessing character You can grab a specific letter using square brackets []. computer start counting at 0.
+// const word ="pizza";
+// console.log(word[0]);
+// console.log(word[1]);
+
+// // Top Essential sring Methods
+// // Javascript gives you bulit-in "tools" (method) to manipulate strings . since strings are immutable,thes method alway return a new string.
+// // * toUppercase()
+
+// let text1 = 'Hello world';
+// console.log(text1.toUpperCase());
+
+
+// let text2 = 'Javascript';
+// console.log(text2.toLowerCase());
+
+
+// // .includes()
+// let text = "JavaScript is awesome";
+// console.log(text.includes('Script'));
+// console.log(text.includes('Java'));
+// console.log(text.includes('python'));
+
+// // case sensitive
+// console.log(text.includes('javascript'));
+
+// // with position parameter
+// console.log(text.includes("is",11));
+
+
+// // .replace()
+// let replacer = 'i love apples';
+// console.log(replacer.replace('apple','oranges'));
+
+// // string .slice() Method.
+
+// // .slice(startIndex, endIndex) - Extracts part of a string and returns it as a new string . Does NOT modify the original string.
+
+// let me = 'my name is omikunle';
+// console.log(me.slice(0,10));
+// console.log(me.slice(0,10));
+// console.log(me.slice(-7,-3));
+// // Extracting file extension from filename.
+// let filename = 'document.pdf';
+// let extension =filename.slice( filename.lastIndexOf(".") + 1);
+// console.log(extension);
+
+
+
+// // Extracting fliename without extension
+// let reportfie = 'quarterly_report.docx';
+// let nameOnly = reportfile.slice(0,reportfile.lastIndexOf("."));
+// console.log(baseName);
+
+
+// // Extracting zip code from address 
+// let address ='123 Main st,springfield, IL 62704';
+// let zipCode = address.slice(address.lastIndexOf("") + 1)
+// console.log(zipCode);//62704
+
+
+
+// wednesday 
+// ** JavaScript Arrays
+// *What is an array?
+
+// AN arrays is an ordered collection of item (elements). Each element has a numerical podition called an index (starting from 0).
+
+// let friuts = ["apples", "banana","Orange"];
+// console.log(friuts);
+
+
+// // Accessing Elements 
+// let friends = ["somadienna","Tohaa", "Emmaem", "Tinubu"];
+// console.log(friends[0]);
+// console.log(friends[2]);
+// console.log(friends[friends.length - 1]);
+
+// array length
+// ** performance (Minor but Real)
+// [] is slightly faster than because it doesn't involve 
+
+
+let a = [5];
+
+console.log(a.length);
+
+// ! Using Constructor (Unsafe)
+// let b = new Array(5); //if u pass onr another, it creates an empty array of that length, rather than array containing that number.
+// console.log(b.length);
+let b = new Array('5'); //if u pass onr another, it creates an empty array of that length, rather than array containing that number.
+console.log(b.length);
+
+
+
+// friends.pop();
+// friends.push('Buhari')
+// console.log(friends);
+// console.log(friends[friends.length - 1]);
+
+// adding/removing elements
+// * push () -Adds to the end 
+// friends.push('pawaaa')
+
+//*pop () -remove from the end 
+
+//!unshift() - Adds to the beginning
+// friends.unshift("Dayo");
+// console.log(friends);
+
+
+// ! shift() - removes frpm the beginning
+// friends.shift();
+// console.log(friends);1111111111
+
+
+
+// let coutries = ["Albania", "Austria", " beigium", "Croatia", "cyprus", " Denmark", "Norway", " Spain"," Luxembourg"];
+
+// **Findig the Element
+// indexOf() - Finds positions of element.
+// console.log(coutries.indexOf ("Austria"));
+// let say we want to start from a particular index.
+//console.log(coutries.indexOf ("Austria",3));
+// console.log(coutries.length);
+
+// lastIndexOf() - Finds last position
+// console.log(coutries.lastIndexOf(" Austria"));
+
+// includes() - Checks if element exists
+// console.log(coutries.includes("Austria"));
+
+// *** JavaScript objects thursday
+// objects are collection of key-value pairs (properties and methods) thwt represent real-world entities.
+
+// JavaScript Objects.
+// In the real world. objects are things like a car, a person or bank account, In JavaScript, Objects are used to represent these real-world in your code. They allow u to group related data and funtions together in a single container.
+
+// * What is an Object?
+// AN object is a collection of properties. A property is an association btw a key (or name ) and value .
+
+/*
+*Key: A string that acts like a label( e.g "color", brand").
+*Value: any data type ( string, number , boolean, Array, or even another object).
+------------------------------------------------------------------------------------------------------------------------------------------------
+*/
+
+ // const car = {
+//     brand:" Toyota",
+//     model: " corolla",
+//     year:2022,
+//     isElectric:false,
+//     colors:["Red", "Blue"]
+// }
+
+// ** modifying objects
+// objects are mutable,meaning you can change them even if they are declared with const.
+
+// Adding a new property .
+// car.price = 2500 
+// console.log(car);
+// console.log(car.brand);
+
+
+
+
+// Updating an existing property
+// car.year = 2023;
+// console.log(car);
+
+// // Deleting a property
+// delete car.isElectric;
+
+
+// Accessing object Properties
+// there are two ways yo get data out of an object 
+
+// *dot notation (.)
+// console.log(car.colors);
+// console.log(car.isElectric);
+
+// // * Bracket Notation
+// console.log(car['model']);
+
+// *** when to use bracket Notation if the contains spaces character, or if the key is stored in a variable
+// const employee = {
+//     "first name":'John',
+//     "last name":"doe",
+//     "email-address": " john@gmail.com",
+//     "phone#": "123-4566-7890",
+// }
+// console.log(employee["first name"]);
+
+// * object Methods
+// A method is empty a function that is stored inside an object. it represents an action the object can take .
+// Inside a method, we often use the keyword "this"
+// * "this" refers to current object( the specific object the code is inside of)
+
+// const user ={
+//     firstName: "Divine",
+//     lastName: "me",
+
+// sayHello: function (){
+//     return "Hello, my name is" + this.firstName; 
+// },
+// // modern ES6 shorthand for writing methods
+
+// getFulName(){
+//     return this.firstName + " " + this.lastName;
+// }
+// }
+// console.log(user.getFullName());
+
+
+
+// *** Conditional, loops, and functions 
+// *Conditionals
+// Conditional allows your program to make decisions and execute different code based on conditions.
+// Real-life examples: Age verification for movie tickets
+let age = 16;
+let ticketPrice;
+
+if(age < 3){
+    ticketPrice = 0
+    console.log("Child gets free admission");
+
+
+    // Allows u test multiple conditions sequentially.
+}else if(age>= 3 && age <=12){
+    ticketPrice = 8;
+    console.log("Child ticket: $8");
+
+}else if(age>= 13 && age <=64){
+    ticketPrice = 15;
+    console.log("Adult ticket: $15");
+
+}else{
+    ticketPrice = 10;
+    console.log("Senior ticket: $10");
+}
+console.log(`Total: $${ticketPrice}`);
+
+
+
+
+// * 'switch' statement 
+// Evaluate an expression and matches its value against 'case' clauses. it's is useful when u have many possible discrete values for a variable.
+
+/* switch (expression){
+case value1:
+    code to run if expression === value1
+    break;
+    case value2:
+        code to run if expression === value2
+    break;
+        }
+ */ 
+
+
+
+
+// ! friday 30th 
+
+        let day = 3;
+        // * compares single expressions against multiple values.
+        switch (day){
+            case 1:
+            console.log('Monday');
+            break;
+            case 2:
+            console.log('Tuesday');
+            break;
+            case 3:
+            console.log('Wednesday');
+            break;
+            default:
+            console.log('Another Day');
+        
+        }
+
+
+        // ! NOTE:Always include break to prevent full-through (execution continuing into the next case).
+        
+        
+        // * performance Considerations
+       // switch is generally faster when there are many cases (3+)
+    //    if-else checks conditions sequentially, while switch can use jump tables 
+    // * Switch is generally faster when there are many cases 
+    // * For few conditions (1-2), performance difference is negligible
+    
+    // ! NOTE : Always include 'break' to prevent fall-through (executions continuing into the next case).
+
+    // ** Ternary Operator ( Conditional Operator) ? :
+    // A concise alternatives to 'if...else' for assigning values or returning results based on a condition
+    // let access = age >= 18 ? "Granted" : "Denied";
+    // console.log(access);
+
+    // the & Types of Loops in JavaScript
+    /*
+    * 1 for loop- when you know iterations
+    * 2 while loop- when conditions unknown
+    * 3 do....while loop- execute at least once
+    * 4 for...in loop- iterate object properties
+    * 5 for...of loop- iterate iterates (arrays, strings)
+    * 6 forEach()- Array method
+    * 7 .map()/filter()/reduce()  -Array functional
+    */
+
+    // Morning Alarms Snoozing 
+    // for(let snoozeCount = 1; snoozeCount <= 5; snoozeCount++){
+    //     console.log(`Snooze #${snoozeCount}: Just 5 more minutes...`); 
+    // };
+
+    // let friends = ["Sarah", "Mike","Alex","Jenny","Tom"];
+
+    // for (let i=0; i<friends.length; i++){
+    //     console.log(`sending invitiation to ${friends[i]}...`);
+    // };
+
+    // // Calculating Your Shopping Bill
+
+    // let prices = [15.99,23.50,8.75,42.00,12.30];
+    // let Total = 0;
+
+    // for(let i=0;i < prices.length; i++){
+    //     Total+=prices[i];
+    //     console.log(`Added $${prices[i]},running total: $${Total}`);
+    // }
+
+    // console.log(`Final b-ill: $${Total.toFixed(2)}`);
+
+
+
+
+    //** wednesday 4 feb
+
+    // ** While loop - "Keep going until something changes"
+    // A while loop in JavaScript is a control flow statement that allows code to be executed repeatedly based on given boolean condition. 
+    // Executes as long as the condition remains true.
+    
+    let count = 0;
+    while(count < 3){
+        console.log(`count is ${count}`);
+        count ++ // Count is 0,1,2,
+    
+    }
+
+    let battery = 20;
+    while (battery < 100){
+    console.log("Charging..." + battery + "%");
+    battery += 10;
+    // *OR
+   // battery  = battery + 10;
+    }  
+    // *Do-while loop
+
+    // The "do... while " loop is very similar to the while loop, with one major difference; it guarantees the code runs at least once.
+    // Similar to while, but execute at least once before checking the condition. 
+
+    let balance =0;
+    do{
+        console.log(`checking balance.....`);
+    } while(balance > 0);
+
+    let num = 0;
+
+    do{
+        console.log(`Number is ${num}`);
+        num++;
+    }while(num < 3);
+
+    // for...in loop.
+    // * The "for...in" loop is designed yo iterate over the keys ( property names ) of an object.
+    
+    // Think of an object like a dictionary.
+    // The keys are the words (e.g, Apple, Banana)
+    // The values are definitions (e.g, " A red fruit", "A yellow fruit").
+
+    const dictionary = {
+        apple: "A red or green fruit",
+        banana: "A yellow curved fruit",
+        cherry: "A small red fruit",
+    };
