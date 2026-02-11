@@ -172,7 +172,7 @@
 
 // AN arrays is an ordered collection of item (elements). Each element has a numerical podition called an index (starting from 0).
 
-// let friuts = ["apples", "banana","Orange"];
+// let fruits = ["apples", "banana","Orange"];
 // console.log(friuts);
 
 
@@ -187,15 +187,15 @@
 // [] is slightly faster than because it doesn't involve 
 
 
-let a = [5];
+// let a = [5];
 
-console.log(a.length);
+// console.log(a.length);
 
 // ! Using Constructor (Unsafe)
 // let b = new Array(5); //if u pass onr another, it creates an empty array of that length, rather than array containing that number.
 // console.log(b.length);
-let b = new Array('5'); //if u pass onr another, it creates an empty array of that length, rather than array containing that number.
-console.log(b.length);
+// let b = new Array('5'); //if u pass onr another, it creates an empty array of that length, rather than array containing that number.
+// console.log(b.length);
 
 
 
@@ -206,7 +206,7 @@ console.log(b.length);
 
 // adding/removing elements
 // * push () -Adds to the end 
-// friends.push('pawaaa')
+// friends.push('pawaa')
 
 //*pop () -remove from the end 
 
@@ -215,32 +215,32 @@ console.log(b.length);
 // console.log(friends);
 
 
-// ! shift() - removes frpm the beginning
+// ! shift() - removes from the beginning
 // friends.shift();
 // console.log(friends);1111111111
 
 
 
-// let coutries = ["Albania", "Austria", " beigium", "Croatia", "cyprus", " Denmark", "Norway", " Spain"," Luxembourg"];
+// let countries = ["Albania", "Austria", " belgium", "Croatia", "cyprus", " Denmark", "Norway", " Spain"," Luxembourg"];
 
-// **Findig the Element
+// **Finding the Element
 // indexOf() - Finds positions of element.
-// console.log(coutries.indexOf ("Austria"));
+// console.log(countries.indexOf ("Austria"));
 // let say we want to start from a particular index.
-//console.log(coutries.indexOf ("Austria",3));
-// console.log(coutries.length);
+//console.log(countries.indexOf ("Austria",3));
+// console.log(countries.length);
 
 // lastIndexOf() - Finds last position
-// console.log(coutries.lastIndexOf(" Austria"));
+// console.log(countries.lastIndexOf(" Austria"));
 
 // includes() - Checks if element exists
-// console.log(coutries.includes("Austria"));
+// console.log(countries.includes("Austria"));
 
 // *** JavaScript objects thursday
-// objects are collection of key-value pairs (properties and methods) thwt represent real-world entities.
+// objects are collection of key-value pairs (properties and methods) that represent real-world entities.
 
 // JavaScript Objects.
-// In the real world. objects are things like a car, a person or bank account, In JavaScript, Objects are used to represent these real-world in your code. They allow u to group related data and funtions together in a single container.
+// In the real world. objects are things like a car, a person or bank account, In JavaScript, Objects are used to represent these real-world in your code. They allow u to group related data and functions together in a single container.
 
 // * What is an Object?
 // AN object is a collection of properties. A property is an association btw a key (or name ) and value .
@@ -323,28 +323,28 @@ console.log(b.length);
 // *Conditionals
 // Conditional allows your program to make decisions and execute different code based on conditions.
 // Real-life examples: Age verification for movie tickets
-let age = 16;
-let ticketPrice;
+// let age = 16;
+// let ticketPrice;
 
-if(age < 3){
-    ticketPrice = 0
-    console.log("Child gets free admission");
+// if(age < 3){
+//     ticketPrice = 0
+//     console.log("Child gets free admission");
 
 
-    // Allows u test multiple conditions sequentially.
-}else if(age>= 3 && age <=12){
-    ticketPrice = 8;
-    console.log("Child ticket: $8");
+//     // Allows u test multiple conditions sequentially.
+// }else if(age>= 3 && age <=12){
+//     ticketPrice = 8;
+//     console.log("Child ticket: $8");
 
-}else if(age>= 13 && age <=64){
-    ticketPrice = 15;
-    console.log("Adult ticket: $15");
+// }else if(age>= 13 && age <=64){
+//     ticketPrice = 15;
+//     console.log("Adult ticket: $15");
 
-}else{
-    ticketPrice = 10;
-    console.log("Senior ticket: $10");
-}
-console.log(`Total: $${ticketPrice}`);
+// }else{
+//     ticketPrice = 10;
+//     console.log("Senior ticket: $10");
+// }
+// console.log(`Total: $${ticketPrice}`);
 
 
 
@@ -367,22 +367,22 @@ case value1:
 
 // ! friday 30th 
 
-        let day = 3;
-        // * compares single expressions against multiple values.
-        switch (day){
-            case 1:
-            console.log('Monday');
-            break;
-            case 2:
-            console.log('Tuesday');
-            break;
-            case 3:
-            console.log('Wednesday');
-            break;
-            default:
-            console.log('Another Day');
+        // let day = 3;
+        // // * compares single expressions against multiple values.
+        // switch (day){
+        //     case 1:
+        //     console.log('Monday');
+        //     break;
+        //     case 2:
+        //     console.log('Tuesday');
+        //     break;
+        //     case 3:
+        //     console.log('Wednesday');
+        //     break;
+        //     default:
+        //     console.log('Another Day');
         
-        }
+        // }
 
 
         // ! NOTE:Always include break to prevent full-through (execution continuing into the next case).
@@ -420,7 +420,7 @@ case value1:
     // let friends = ["Sarah", "Mike","Alex","Jenny","Tom"];
 
     // for (let i=0; i<friends.length; i++){
-    //     console.log(`sending invitiation to ${friends[i]}...`);
+    //     console.log(`sending invitation to ${friends[i]}...`);
     // };
 
     // // Calculating Your Shopping Bill
@@ -444,46 +444,284 @@ case value1:
     // A while loop in JavaScript is a control flow statement that allows code to be executed repeatedly based on given boolean condition. 
     // Executes as long as the condition remains true.
     
-    let count = 0;
-    while(count < 3){
-        console.log(`count is ${count}`);
-        count ++ // Count is 0,1,2,
+    // let count = 0;
+    // while(count < 3){
+    //     console.log(`count is ${count}`);
+    //     count ++ // Count is 0,1,2,
     
-    }
+    // }
 
-    let battery = 20;
-    while (battery < 100){
-    console.log("Charging..." + battery + "%");
-    battery += 10;
+    // let battery = 20;
+    // while (battery < 100){
+    // console.log("Charging..." + battery + "%");
+    // battery += 10;
     // *OR
    // battery  = battery + 10;
-    }  
+    // }  
     // *Do-while loop
 
     // The "do... while " loop is very similar to the while loop, with one major difference; it guarantees the code runs at least once.
     // Similar to while, but execute at least once before checking the condition. 
 
-    let balance =0;
-    do{
-        console.log(`checking balance.....`);
-    } while(balance > 0);
+    // let balance =0;
+    // do{
+    //     console.log(`checking balance.....`);
+    // } while(balance > 0);
 
-    let num = 0;
+    // let num = 0;
 
-    do{
-        console.log(`Number is ${num}`);
-        num++;
-    }while(num < 3);
+    // do{
+    //     console.log(`Number is ${num}`);
+    //     num++;
+    // }while(num < 3);
 
     // for...in loop.
-    // * The "for...in" loop is designed yo iterate over the keys ( property names ) of an object.
+    // * The "for...in" loop is designed to iterate over the keys ( property names ) of an object.
     
     // Think of an object like a dictionary.
     // The keys are the words (e.g, Apple, Banana)
     // The values are definitions (e.g, " A red fruit", "A yellow fruit").
 
-    const dictionary = {
-        apple: "A red or green fruit",
-        banana: "A yellow curved fruit",
-        cherry: "A small red fruit",
-    };
+    // const dictionary = {
+    //     apple: "A red or green fruit",
+    //     banana: "A yellow curved fruit",
+    //     cherry: "A small red fruit",
+    // };
+
+    // console.log(`=== Reading the dictionary`);
+    // for(let word in dictionary){
+    //     console.log(`Word: "${word}"`);
+    //     console.log(`DEFINITION; ${dictionary[word]}`);
+    //     console.log("---");
+    // }
+
+    // ** Functions
+    // think of functions as recipes, tools or machines that perform specific tasks, You define them once and use them many times.
+
+
+    // function greet(name){
+    //     return `Hello, ${name}!`;
+    // }
+    // console.log(greet('Alice'));
+    // console.log(greet('divine'));
+
+
+    // * Hoisting
+    // Javascript moves declarations to the top of their scope before running the code 
+    // ! JavaScript hoist declaration, not value
+    // tempo
+    // console.log(age);
+    // var age = 25;
+
+
+    // let age;
+    // console.log(age);
+
+    // function expression
+//     const sayHello = function(){
+//         console.log("Hello");
+//     }
+//     sayHello ()
+
+    // * arrow function
+//     const say = () => {
+//         console.log("Hii");
+//     };
+// ** Thursday 5th
+// ** JavaScript function, continuation .
+
+// Function are the fundamental building block of javaScript. They allow you to bundle logic make your code reasonable, and organize complex operation into manageable pieces.
+
+// Think of a function like a machine in a factory:
+// Input: You give it raw materials (parameter/Arguments).
+// processing: It performs a specific task (the function Body).
+// Output : it spits out a finished   product (return value ).
+
+
+// The anatomy of a function
+// function makeCoffee(type){//" type" is a parameter 
+//     return 'here is your ' + type;
+    
+// }
+
+// let myCup = makeCoffee('Latte'); // "latte" is an argument 
+// console.log(myCup);
+
+
+/* 
+*function: the keyboard used to define it
+*makeCoffee: The name of the function (customable ).
+*type (parameter): A placeholder variable for data you will pass in later
+*latte (Argument): the actual data you pass when running the function.
+*return: they keyword that stops the functions and sends a value back to where it was called.
+*/
+
+// * ( WAYS TO DEFINE FUNCTIONS )
+// * Functions Declarations (The Traditional way)
+// This is the standard way. A key feature of declaration is hoisting you can call the function before you define ot in the code.
+
+
+// onlineManager('BigSam');
+
+// function onlineManager(name){
+//     console.log(` Hello, ${name}`);
+// }
+
+
+// Function Expression
+// Here, you store functions inside of a variable. these are most hoisted, meaning you must define them before you call them.
+// const add = function(a,b){
+//     return a + b;
+// };
+
+// console.log(add(5,3));
+
+
+// * Arrow Function
+// introduced in 2015, this is a shorter syntax. it removes the function keywords and introduced the "fat arrow" => it is commonly used for short, one-line operations.
+// ! Tradition
+// const multiply =function (x,y){
+//     return x * y
+// };
+
+
+
+
+
+
+// * Arrow Function
+// const multiplyArrow = (x,y) => {
+//     return x * y;
+// };
+// console.log(multiplyArrow (2,3));
+
+// // even shorter (implicit Return)
+// // if it's one line, you can remove {} and " return"
+// const quickMultiple = (x,y) => x * y;
+
+
+// console.log(quickMultiple(2,3));
+// ! NOTE: Arrow function treat the 'this' keyword differently than regular functions (lexical scoping). They are often preferred for callbacks.
+
+// *** [The "this" keyword difference: Regular Function vs Arrow functions ]
+// regular functions and "this "
+// regular functions and "this " context, determined by how they're called:
+
+// const obj = {
+//     name:'StreamingService',
+//     user: ['Alice', 'Bob', 'charlie'],
+
+// // Method using regular function
+// getActiveUser: function(){
+//     console.log(this.name);
+
+//      this.user.forEach(user => {
+//       console.log(`${user} is active on ${this.name}`);
+//     });
+//   }
+// };
+
+// obj.getActiveUser();
+
+
+
+
+
+//* Friday 6th 2026
+// function sendWelcomeEmail(user, discount){
+//     const emailBody =`
+//     Hi ${user},
+    
+//     welcome to our store
+//     Because you joined today, here is a ${discount}% off coupon.
+    
+//     Total price: $${100-(100*(discount / 100))}
+    
+//     Best,
+//     The Team.
+    
+//     `
+//     return emailBody;
+// };
+
+// console.log(sendWelcomeEmail(onlineManager, 20));
+
+// * Destructuring is a fancy word for unpacking, it allows you to pull values out of arrays or properties out fo objects and save them into distinct variables instantly.
+
+// object Destructuring.
+// const user = { id:1, username:"dev_guru", email:"guru@code.com"} 
+// const id = user.id;
+// const username = user.name;
+
+
+// with Destructuring
+//  const user = {id:23, username:'onlineManager', email:"manager@gmail.com"};
+
+
+
+// //  * in-Depth Tip: You can even rename variables while destructing!
+// const {username: myName} = user;
+// console.log(myName);
+
+// // Array Destructuring
+// const colors = ['Red', 'Green','Blue','yellow', 'Vermilion', 'Mauve','Crimson','indigo','Teal'];
+// const [primary, secondary, y, , , mauve] = colors;
+// console.log(primary);
+// console.log(secondary);
+// console.log(mauve);
+
+// Spread vs rest operator(...) => "Extends"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// const fruit = ['Apple','Banana'];
+// const veggies = ['Carrot', 'Spinach'];
+
+// const ShoppingList = [...fruit, ...veggies, "Milk"];
+// console.log(ShoppingList);
+
+
+// // * Rest Operator(...) in javaScript is a feature that allows u to gather ('collect ') multiple distinct element and condense them into a single array or object.
+
+// function roadTrip(driver, navigator, ...passengers){
+//     console.log(`Driver: ${driver}`);
+//     console.log(`passengers: ${passengers}`);
+// };
+
+// roadTrip( 'Alice', 'Bob', 'Charlie', 'David', 'Eve')
+
+// const textUser = {
+//     id:1,
+//     name: 'sam',
+//     email: 'sam@mail.com',
+//     password: ' superSecretPassword'
+// };
+
+// const {password, ...safeUser} =textUser;
+// console.log(safeUser);
+
+
+
+
+//**  wednesday 11th
+// * Array methods: Map, filter, reduce
+// These are the "holy trinity" of functional array manipulation. They do not mutate the original array; they return a new result.
+
+// * .map()
+// purpose: Transform every element in an array. Returns: a New array of the same length.
+// Example: Convert price to a formatted string.
+
+const prices = [10,20,30];
+const formatted = prices.map(price => `$$(price).00`);
+console.log(formatted);
