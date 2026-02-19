@@ -20,12 +20,12 @@
 // console.log(pi);
 
 
-// ** initilization
-// let can be declared without an initial value it defaults to undefined.
-// Must be initilized with a value immediately when declared.
+// ** initialization
+//* let can be declared without an initial value it defaults to undefined.
+// * const Must be initialized with a value immediately when declared.
 
 // let playName;
-// playName = 'marioo ';
+// playName = 'mario ';
 
 // playerName =' ayo';
 // console.log(playerName);
@@ -53,10 +53,10 @@
 */
  
 // ***strings
-// in programming a string is just a fancy word for test, It is a sequence of characters (letters, numbers, symbols) strung together.
+// in programming a string is just a fancy word for text, It is a sequence of characters (letters, numbers, symbols) strung together.
 // ? How to create a string.
 // There are three ways to define a string to javascript
-// ? single & double Quotes (the basics) these works almost exactly the same,You judt need to add the starting and ending quote.
+// ? single & double Quotes (the basics) these works almost exactly the same,You just need to add the starting and ending quote.
 
 
 // const firstName = 'ibraheem'; // single quotes ( Common Preferences)
@@ -97,21 +97,21 @@
 
 
 
-// // friday 23rd
-// // ** Getting info from strings 
-// // Even though strings are just text ,javascript treats them like of character.
-// // Lemgth Find out how main charaters are in the string ( inclined space).
+// **friday 23rd jan 2026
+// ** Getting info from strings 
+// Even though strings are just text ,javascript treats them like of character.
+// Lemgth Find out how main charaters are in the string ( inclined space).
 
 // const password ='12345';
 // console.log(password.length);
-// // accessing character You can grab a specific letter using square brackets []. computer start counting at 0.
+// accessing character You can grab a specific letter using square brackets []. computer start counting at 0.
 // const word ="pizza";
 // console.log(word[0]);
 // console.log(word[1]);
 
-// // Top Essential sring Methods
-// // Javascript gives you bulit-in "tools" (method) to manipulate strings . since strings are immutable,thes method alway return a new string.
-// // * toUppercase()
+// Top Essential string Methods
+// Javascript gives you built-in "tools" (method) to manipulate strings . since strings are immutable,these method alway return a new string.
+// * toUppercase()
 
 // let text1 = 'Hello world';
 // console.log(text1.toUpperCase());
@@ -365,7 +365,7 @@ case value1:
 
 
 
-// ! friday 30th 
+// ! friday 30th JAN
 
         // let day = 3;
         // // * compares single expressions against multiple values.
@@ -527,7 +527,7 @@ case value1:
 //     const say = () => {
 //         console.log("Hii");
 //     };
-// ** Thursday 5th
+// ** Thursday 5th FEB
 // ** JavaScript function, continuation .
 
 // Function are the fundamental building block of javaScript. They allow you to bundle logic make your code reasonable, and organize complex operation into manageable pieces.
@@ -722,6 +722,119 @@ case value1:
 // purpose: Transform every element in an array. Returns: a New array of the same length.
 // Example: Convert price to a formatted string.
 
-const prices = [10,20,30];
-const formatted = prices.map(price => `$$(price).00`);
+const prices = [10, 20, 30];
+const formatted = prices.map(price => `$${price}.00`);
 console.log(formatted);
+
+// * filter()
+// purpose: Select elements that meet a specific condition.Returns: A new arrays(can be smaller than the original )
+// Example: Get only passing scores.
+const scores = [45,80,92,30,66];
+const passing = scores.filter(score => score >= 60);
+console.log(passing); 
+
+
+// .reduce()
+// Purpose boils an array down to a single value (number, object, string, etc).Returns:a single value(accumulator.)
+const numbers = [10, 20, 30, 40];
+const total = numbers.reduce((accumulator, current)=> {
+    return accumulator + current;
+},0)//0 is the starting value for accumulator
+
+
+console.log(total);
+
+// * Template literals
+// templates literals allows you to embed variables  directly into strings using backticks (') instead of quotes. They also support    multi-line strings without 
+
+// Old way (Concatenation);
+// const name = 'John';
+// const greeting = 28;
+// const greeting = 'Hello' + name + "!"
+
+// Embedding variables
+const greeting = "Hello, ${user}, You are ${age} years old.";
+
+
+// ES6+ way (Template literals);
+const user = 'Jane'
+const age = 28; 
+
+// multi-line strings(no need for \n)
+const htmlSnippet = `
+<div>
+<h1>${user}</h1>
+<p>Status</p>
+</div>
+`;
+console.log(greeting);
+console.log(htmlSnippet);
+
+// * optional Chaining(? .)
+//  This creates a safe way to access nested object properties. if a property doesn't exists 
+
+
+const userProfile = {
+    name: "sam",
+    details: {
+        // email: "sam@example.com"
+    }
+};
+
+// Safe access to nested property using optional chaining
+// ❌unsafe way (throw Error if details is missing)clg
+// console.log(userProfile.details.address.city);
+
+// optional chaining 
+console.log(userProfile.details?.address?.city);
+
+
+
+// * Nullish Coalescing (??)
+
+
+
+
+
+// ** THURSDAY 12TH FEB 2026
+
+
+// * Nullish Coalescing (??)
+
+
+//  Nullish Coalescing (??) is a logic gate in javascript that provides  a fallback value only when the original value is 'nullish' (strictly or undefined). it is also a logical operator in JavaScript that returns the right hand operand when the left-hand operand when the left-hand operand is null or undefined, and otherwise returns the left-hand operand.  
+
+
+
+let value1 =null ?? "Divine";
+console.log(value1);
+let value2 =undefined ?? "default";
+console.log(value2);
+let value3 =0 ?? "default";
+console.log(value3);
+let value4 ="" ?? "default";
+console.log(value4);
+let value5 =false ?? "default";
+console.log(value5);
+
+
+// Key distinction from OR (ll):
+// The crucial diff is that ?? only consider null and undefined as "nullish"  while // treats all falsy (0,"",false,null , undefined, NaN) as triggering the fallback.
+
+let count = 0;
+
+console.log(count || 10); // 10
+console.log(count ?? 10); // 0
+
+// * DOM ->
+// It is that bridge between your HTML CODE (the structure of the page ) and JavaScript (the logic ).Without the DOM. JavaScript would not be able to  see 'see', understand, or manipulate the HTML or manipulate the html elements on a webpage.  
+
+// getElementById()
+
+function updateUser(){
+    const profile = document.getElementById('user-profile');
+    profile.style.backgroundColor = "#cf2424";
+    profile.querySelector('h2').textContent = "I'm number one"
+
+
+};
